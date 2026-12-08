@@ -34,7 +34,7 @@ pipeline {
 
         stage('Secrets Scan - Gitleaks') {
             steps {
-                sh 'gitleaks detect --source . -v'
+                sh '/usr/local/bin/gitleaks detect --source . -v'
             }
         }
 
